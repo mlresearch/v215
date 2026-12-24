@@ -34,7 +34,7 @@ author:
   family: Destercke
 - given: Emmanuel
   family: Dubois
-- given: Loı̈c
+- given: Loïc
   family: Dumas
 - given: Emmanuelle
   family: Sarrazin
